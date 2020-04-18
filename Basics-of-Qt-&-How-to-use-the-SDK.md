@@ -4,3 +4,4 @@ Here you can find documentation about how to set up the environment to start dev
 
 You will also find some tutorials that implement the examples included with the SDK.
 
+* [Setting up the development environment](https://github.com/bnogalm/StellarQtSDK/wiki/Setting-up-the-development-environment)
